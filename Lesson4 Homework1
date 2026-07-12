@@ -1,0 +1,8 @@
+# Putting in a number
+number = float(input("Enter a number: "))
+
+# Square root
+square_root = number ** 0.5
+
+# Printing the result
+print("The square root of", number, "is", square_root)
